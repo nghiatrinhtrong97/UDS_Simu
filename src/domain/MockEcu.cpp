@@ -30,7 +30,7 @@ bool MockECU::isDtcConfirmed() {
     return dtcOverTemp.status.bits.confirmedDTC;
 }
 
-DTCSnapshot MockECU::getDtcSnapshot() {
+MyDTCSnapshot MockECU::getDtcSnapshot() {
     return dtcOverTemp.snapshot_data;
 }
 
